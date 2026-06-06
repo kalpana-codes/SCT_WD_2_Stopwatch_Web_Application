@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right, #74ebd5, #9face6);
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+#display{
+    font-size:45px;
+    margin:25px 0;
+}
+
+button{
+    padding:12px 20px;
+    margin:8px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:black;
+    color:white;
+}
+/* Your existing CSS code above */
+
+#laps {
+    margin-top: 20px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#laps p {
+    background: #f2f2f2;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
